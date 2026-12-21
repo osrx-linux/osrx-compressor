@@ -4,7 +4,7 @@
 # Requirements
 To use this software you require:
 - An x64 or i686 installed copy of OS/RX 25 or newer
-- Java 11+ to be installed on your ISO (installed by default on OS/RX 24+)
+- Java 11+ to be installed on your OS (installed by default on OS/RX 24+)
 - A terminal
 - Administrative permissions
 
